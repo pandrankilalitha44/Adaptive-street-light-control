@@ -108,8 +108,8 @@ The LPC2148 is the central controller. The LDR signal passes through the ADC, th
 ### 🖼️ System Block Diagram
 
 <p align="center">
-  <img src="Adaptive streetlight control block daigram.png"
-       alt="Adaptive streetlight control block daigram.png"
+  <img src="Street_Light_Control\images\Adaptive streetlight control block daigram.png"
+       alt="Adaptive streetlight control block daigram"
        width="100%">
 </p>
 
